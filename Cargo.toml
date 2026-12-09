@@ -1,0 +1,21 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-testimonial"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Testimonials for Laravel for Rust: name, role, company, avatar, rating and translatable content stored as a locale JSON map, active/ordered scopes and locale fallback"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-testimonial"
+keywords = ["laravel", "testimonial", "reviews", "translatable", "cms"]
+
+[lib]
+name = "laravel_rust_testimonial"
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
