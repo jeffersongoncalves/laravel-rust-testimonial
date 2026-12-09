@@ -2,6 +2,10 @@
 
 # Laravel Rust Testimonial
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-testimonial?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-testimonial/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-testimonial/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-testimonial/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-testimonial?style=flat-square)](LICENSE.md)
+
 Customer testimonials for [Laravel for Rust](https://laravel.com/rust):
 
 - **Testimonials** in a `testimonials` table: name, optional role, company, avatar and rating, an `order` and an `is_active` flag.
